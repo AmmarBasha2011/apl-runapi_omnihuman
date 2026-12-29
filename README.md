@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة runapi_omnihuman للغة APL
 
 مكتبة runapi للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `runapi`.
